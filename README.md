@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pystac_ext_version للغة APL
 
 مكتبة pystac للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pystac`.
